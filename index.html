@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <title>PDF Upload Form</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      body {
+        font-family: "Inter", sans-serif;
+        background-color: #f3f4f6;
+      }
+      .form-container {
+        max-width: 28rem;
+        margin: 2rem auto;
+        padding: 2rem;
+        background-color: white;
+        border-radius: 0.5rem;
+        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+      }
+      .file-input {
+        border: 2px dashed #d1d5db;
+        padding: 1rem;
+        border-radius: 0.375rem;
+        width: 100%;
+        cursor: pointer;
+      }
+      .file-input:hover {
+        border-color: #2563eb;
+        background-color: #f8fafc;
+      }
+      .submit-button {
+        transition: background-color 0.2s ease-in-out;
+      }
+      .submit-button:hover {
+        background-color: #1d4ed8;
+      }
+      .text-input {
+        width: 100%;
+        padding: 0.5rem;
+        border: 1px solid #d1d5db;
+        border-radius: 0.375rem;
+        outline: none;
+        transition: border-color 0.2s ease-in-out;
+      }
+      .text-input:focus {
+        border-color: #2563eb;
+      }
+    </style>
+  </head>
+  <body class="flex items-center justify-center min-h-screen">
+    <div class="form-container">
+      <h2 class="text-2xl font-semibold text-gray-800 mb-6 text-center">
+        Provide You Information
+      </h2>
+      <form
+        action="https://genos778.app.n8n.cloud/webhook-test/c3caf640-8647-44db-ab0d-da2df247d6af"
+        method="post"
+        enctype="multipart/form-data"
+      >
+        <div class="mb-4">
+          <label
+            for="name"
+            class="block text-gray-700 font-medium mb-2"
+            >Name</label
+          >
+          <input
+            type="text"
+            name="name"
+            id="name"
+            class="text-input"
+            required
+          />
+        </div>
+        <div class="mb-4">
+          <label
+            for="email"
+            class="block text-gray-700 font-medium mb-2"
+            >Email</label
+          >
+          <input
+            type="email"
+            name="email"
+            id="email"
+            class="text-input"
+            required
+          />
+        </div>
+        <div class="mb-4">
+          <label
+            for="contact"
+            class="block text-gray-700 font-medium mb-2"
+            >Contact Number</label
+          >
+          <input
+            type="tel"
+            name="contact"
+            id="contact"
+            class="text-input"
+            required
+          />
+        </div>
+        <div class="mb-4">
+          <label
+            for="file"
+            class="block text-gray-700 font-medium mb-2"
+            >Resume</label
+          >
+          <input
+            type="file"
+            name="file"
+            id="file"
+            accept="application/pdf"
+            class="file-input"
+            required
+          />
+        </div>
+        <button
+          type="submit"
+          class="submit-button w-full bg-blue-600 text-white py-2 px-4 rounded-md font-medium"
+        >
+          Proceed
+        </button>
+      </form>
+    </div>
+  </body>
+</html>
