@@ -6,7 +6,7 @@
       name="viewport"
       content="width=device-width, initial-scale=1.0"
     />
-    <title>PDF Upload Form</title>
+    <title>Resume Upload Form</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
       body {
@@ -54,10 +54,10 @@
   <body class="flex items-center justify-center min-h-screen">
     <div class="form-container">
       <h2 class="text-2xl font-semibold text-gray-800 mb-6 text-center">
-        Provide You Information
+        Submit Your Application
       </h2>
       <form
-        action="https://genos778.app.n8n.cloud/webhook/c3caf640-8647-44db-ab0d-da2df247d6af"
+        action="https://genos778.app.n8n.cloud/webhook/74b613db-48e8-45ea-b73f-09a203bd71fa"
         method="post"
         enctype="multipart/form-data"
       >
@@ -65,13 +65,14 @@
           <label
             for="name"
             class="block text-gray-700 font-medium mb-2"
-            >Name</label
+            >Full Name</label
           >
           <input
             type="text"
             name="name"
             id="name"
             class="text-input"
+            placeholder="Enter your name"
             required
           />
         </div>
@@ -79,13 +80,14 @@
           <label
             for="email"
             class="block text-gray-700 font-medium mb-2"
-            >Email</label
+            >Email Address</label
           >
           <input
             type="email"
             name="email"
             id="email"
             class="text-input"
+            placeholder="Enter your email"
             required
           />
         </div>
@@ -93,13 +95,14 @@
           <label
             for="contact"
             class="block text-gray-700 font-medium mb-2"
-            >Contact Number</label
+            >Phone Number</label
           >
           <input
             type="tel"
             name="contact"
             id="contact"
             class="text-input"
+            placeholder="Enter your phone number"
             required
           />
         </div>
@@ -107,7 +110,7 @@
           <label
             for="file"
             class="block text-gray-700 font-medium mb-2"
-            >Resume</label
+            >Resume (PDF)</label
           >
           <input
             type="file"
@@ -118,11 +121,37 @@
             required
           />
         </div>
+        <div class="mb-4">
+          <label
+            for="jobRole"
+            class="block text-gray-700 font-medium mb-2"
+            >Job Role</label
+          >
+          <select
+            name="jobRole"
+            id="jobRole"
+            class="text-input"
+            required
+          >
+            <option
+              value=""
+              disabled
+              selected
+            >
+              Select a job role
+            </option>
+            <option value="dotnet-developer">.NET Developer</option>
+            <option value="ai-engineer">AI Engineer</option>
+            <option value="junior-react-developer">
+              Junior React Developer
+            </option>
+          </select>
+        </div>
         <button
           type="submit"
           class="submit-button w-full bg-blue-600 text-white py-2 px-4 rounded-md font-medium"
         >
-          Proceed
+          Submit Application
         </button>
       </form>
     </div>
